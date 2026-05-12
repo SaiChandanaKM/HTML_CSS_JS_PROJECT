@@ -58,13 +58,18 @@ footer{
     text-shadow: 2px 2px 5px gray;
 }
 .forms div{
-    background-color: rgb(238, 208, 171);
+   
     margin: auto;
     padding: 20px;
     width: 300px;
    display: flex;
    flex-direction: column;
    
+}
+.forms{
+    box-shadow: 3px 2px 5px gray;;
+    margin: 20px;
+     background-color: rgb(238, 208, 171);
 }
 .forms button{
     background-color: rgb(230, 142, 34);
@@ -74,5 +79,19 @@ footer{
     margin-right: auto;
     padding: 3px;
     
+}
+table,th,td{
+    border: 3px black solid;
+    padding: 8px;
+}
+table{
+    width: 100%;
+    background-color: rgb(244, 244, 188);
+    border-collapse: collapse;
+    text-align: center;
+    margin: 20px;
+}
+th{
+    background-color: rgb(228, 228, 62);
 }
 
